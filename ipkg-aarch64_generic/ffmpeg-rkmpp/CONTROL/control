@@ -1,0 +1,20 @@
+Package: ffmpeg-rkmpp
+Version: 1.0-1
+Depends: libc, libffmpeg-rkmpp
+Provides: ffmpeg
+Source: package/TD/ffmpeg-rkmpp
+SourceName: ffmpeg-rkmpp
+Section: multimedia
+SourceDateEpoch: 1761196810
+Architecture: aarch64_generic
+Installed-Size: 131825
+Description:  FFmpeg is a a software package that can record, convert and stream digital
+ audio and video in numerous formats.
+ 
+ FFmpeg licensing / patent issues are complex. It is the reponsibility of the
+ user to understand any requirements in this regard with its usage. See:
+ https://ffmpeg.org/legal.html for further information.
+ 
+ This is a rockchip mpp variant.
+ .
+ This package contains the FFmpeg command line tool.

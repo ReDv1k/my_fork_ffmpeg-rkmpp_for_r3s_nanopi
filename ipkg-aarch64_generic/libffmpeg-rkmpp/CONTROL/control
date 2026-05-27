@@ -1,0 +1,20 @@
+Package: libffmpeg-rkmpp
+Version: 1.0-1
+Depends: libc, libpthread, zlib, libbz2-1.0, alsa-lib, libgnutls, libopus, lame-lib, libx264, rkrga, libv4l, mpp, libdrm, fdk-aac
+Provides: libffmpeg, libavcodec.so.59, libavformat.so.59, libavutil.so.57, libswresample.so.4
+Source: package/TD/ffmpeg-rkmpp
+SourceName: libffmpeg-rkmpp
+Section: libs
+SourceDateEpoch: 1761196810
+Architecture: aarch64_generic
+Installed-Size: 9982897
+Description:  FFmpeg is a a software package that can record, convert and stream digital
+ audio and video in numerous formats.
+ 
+ FFmpeg licensing / patent issues are complex. It is the reponsibility of the
+ user to understand any requirements in this regard with its usage. See:
+ https://ffmpeg.org/legal.html for further information.
+ 
+ This is a rockchip mpp variant.
+ .
+ This package contains full-featured FFmpeg shared libraries.
